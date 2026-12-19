@@ -27,6 +27,18 @@
       "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755278182260_FC_Malisheva.png"
     },
     {
+      "team": "Gjilani",
+      "p": 18,
+      "w": 8,
+      "d": 6,
+      "l": 4,
+      "gs": 28,
+      "ga": 17,
+      "gd": 11,
+      "pts": 30,
+      "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755278076133_SC_Gjilani_logo.webp"
+    },
+    {
       "team": "Drita",
       "p": 17,
       "w": 8,
@@ -37,18 +49,6 @@
       "gd": 7,
       "pts": 28,
       "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755278014805_FC_Drita_Logo.png"
-    },
-    {
-      "team": "Gjilani",
-      "p": 17,
-      "w": 7,
-      "d": 6,
-      "l": 4,
-      "gs": 25,
-      "ga": 17,
-      "gd": 8,
-      "pts": 27,
-      "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755278076133_SC_Gjilani_logo.webp"
     },
     {
       "team": "Ballkani",
@@ -64,14 +64,14 @@
     },
     {
       "team": "Dukagjini",
-      "p": 17,
+      "p": 18,
       "w": 6,
-      "d": 7,
+      "d": 8,
       "l": 4,
-      "gs": 18,
-      "ga": 15,
+      "gs": 19,
+      "ga": 16,
       "gd": 3,
-      "pts": 25,
+      "pts": 26,
       "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755278044364_Dukagjini.png"
     },
     {
@@ -88,13 +88,13 @@
     },
     {
       "team": "Drenica",
-      "p": 17,
+      "p": 18,
       "w": 3,
       "d": 7,
-      "l": 7,
+      "l": 8,
       "gs": 18,
-      "ga": 29,
-      "gd": -11,
+      "ga": 32,
+      "gd": -14,
       "pts": 16,
       "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755278031322_DRENICA.jpeg"
     },
@@ -112,14 +112,14 @@
     },
     {
       "team": "Vushtrria",
-      "p": 17,
+      "p": 18,
       "w": 1,
-      "d": 0,
+      "d": 1,
       "l": 16,
-      "gs": 10,
-      "ga": 47,
+      "gs": 11,
+      "ga": 48,
       "gd": -37,
-      "pts": 3,
+      "pts": 4,
       "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755279435480_Vushtrria.png"
     }
   ]
