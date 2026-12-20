@@ -4,26 +4,26 @@
   "rows": [
     {
       "team": "Prishtina",
-      "p": 17,
+      "p": 18,
       "w": 11,
-      "d": 5,
+      "d": 6,
       "l": 1,
       "gs": 31,
       "ga": 13,
       "gd": 18,
-      "pts": 38,
+      "pts": 39,
       "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755278192536_PRISHTINA.png"
     },
     {
       "team": "Malisheva",
-      "p": 17,
+      "p": 18,
       "w": 10,
-      "d": 4,
+      "d": 5,
       "l": 3,
       "gs": 33,
       "ga": 16,
       "gd": 17,
-      "pts": 34,
+      "pts": 35,
       "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755278182260_FC_Malisheva.png"
     },
     {
@@ -39,28 +39,28 @@
       "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755278076133_SC_Gjilani_logo.webp"
     },
     {
-      "team": "Drita",
-      "p": 17,
-      "w": 8,
-      "d": 4,
-      "l": 5,
-      "gs": 24,
-      "ga": 17,
-      "gd": 7,
-      "pts": 28,
-      "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755278014805_FC_Drita_Logo.png"
-    },
-    {
       "team": "Ballkani",
-      "p": 17,
-      "w": 8,
+      "p": 18,
+      "w": 9,
       "d": 2,
       "l": 7,
-      "gs": 25,
+      "gs": 26,
       "ga": 16,
-      "gd": 9,
-      "pts": 26,
+      "gd": 10,
+      "pts": 29,
       "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755277999904_FC_Ballkani.png"
+    },
+    {
+      "team": "Drita",
+      "p": 18,
+      "w": 8,
+      "d": 4,
+      "l": 6,
+      "gs": 24,
+      "ga": 18,
+      "gd": 6,
+      "pts": 28,
+      "logo": "https://s3.eu-central-1.amazonaws.com/ffk-prod/Teams/1755278014805_FC_Drita_Logo.png"
     },
     {
       "team": "Dukagjini",
